@@ -1,0 +1,4 @@
+Financial Report
+--------------------
+Balance: 1000.0
+Good job! You still have money left.
